@@ -1,0 +1,69 @@
+.roadmap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.roadmap-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--glass-border);
+  transform: translateX(-50%);
+}
+
+.roadmap-item {
+  position: relative;
+  width: 50%;
+}
+
+.roadmap-item.left {
+  padding-right: 40px;
+  align-self: flex-start;
+  text-align: right;
+}
+
+.roadmap-item.right {
+  padding-left: 40px;
+  align-self: flex-end;
+}
+
+.roadmap-card {
+  padding: 26px 28px;
+  display: inline-block;
+  width: 100%;
+}
+
+.roadmap-index {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+.roadmap-card h4 {
+  font-family: var(--font-display);
+  font-size: 19px;
+  margin: 10px 0;
+}
+
+.roadmap-card p {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+@media (max-width: 800px) {
+  .roadmap-line {
+    left: 8px;
+  }
+  .roadmap-item,
+  .roadmap-item.left,
+  .roadmap-item.right {
+    width: 100%;
+    padding-left: 34px;
+    padding-right: 0;
+    text-align: left;
+  }
+}

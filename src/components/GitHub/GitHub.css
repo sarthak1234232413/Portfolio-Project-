@@ -1,0 +1,110 @@
+.github-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.github-stat {
+  padding: 26px 20px;
+  text-align: center;
+}
+
+.github-stat-icon {
+  font-size: 22px;
+  color: var(--secondary);
+  margin-bottom: 12px;
+}
+
+.github-stat-value {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.github-stat-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.github-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.github-repos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.github-repo-card {
+  padding: 22px 22px 20px;
+  display: block;
+}
+
+.github-repo-card h4 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.github-repo-card p {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  min-height: 36px;
+}
+
+.github-repo-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.github-repo-stars {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-dim);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.github-fallback {
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.github-fallback a {
+  color: var(--secondary);
+}
+
+.github-cta {
+  display: inline-flex;
+}
+
+@media (max-width: 900px) {
+  .github-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .github-repos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .github-repos {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,91 @@
+.education-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 24px;
+}
+
+.education-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.education-card {
+  padding: 30px 28px;
+}
+
+.education-icon {
+  font-size: 24px;
+  color: var(--secondary);
+  margin-bottom: 14px;
+}
+
+.education-year {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-dim);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.education-card h4 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.education-place {
+  font-size: 13px;
+  color: var(--primary);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.education-card p {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.certifications-card {
+  padding: 30px 28px;
+}
+
+.certifications-card h4 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: var(--secondary);
+}
+
+.certifications-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.certifications-card li {
+  font-size: 14px;
+  color: var(--text-muted);
+  padding-left: 18px;
+  position: relative;
+}
+
+.certifications-card li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+}
+
+@media (max-width: 860px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}
